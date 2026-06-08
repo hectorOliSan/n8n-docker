@@ -6,7 +6,6 @@ services:
   postgres:
     image: postgres:16
     container_name: n8n-postgres
-    restart: always
     environment:
       - POSTGRES_USER=n8n
       - POSTGRES_PASSWORD=n8n
@@ -22,7 +21,6 @@ services:
 
   n8n:
     image: docker.n8n.io/n8nio/n8n
-    restart: always
     environment:
       - GENERIC_TIMEZONE=Atlantic/Canary
       - TZ=Atlantic/Canary
